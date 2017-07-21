@@ -12,8 +12,8 @@ Also note that the number of 'dots' in a tether are not related to the distance 
 # Tether spacing stats #
 Tethers can not overlap each other. In OMBC if a player attempts to launch a tethered projectile to close to another tether a warning circle appears and the game will not allow the hub to fire. Using a blank map and firing tethers in a circle we have attempted to measure the minimum angle between tethers. As can be seen in the 2 images below:
 
-![](https://github.com/Scorched-Moon/site/wiki/images/rotation_example1.png)
-![](https://github.com/Scorched-Moon/site/wiki/images/rotation_example2.png)
+![](https://github.com/Scorched-Moon/scorched-moon.github.io/wiki/images/rotation_example1.png)
+![](https://github.com/Scorched-Moon/scorched-moon.github.io/wiki/images/rotation_example2.png)
 
 Only 11 tethers can be placed but it isn't even. While I may have made a mistake in placing I did perform this test a couple of times and received this result each time. I believe that when moving the pointer OMBC checks to see if you are within 30 degrees of another tether and prevents you from firing if you are (thereby giving each individual tether a 15 degree leeway on each side). I suspect the last tether is impossible to place because while there is technically a 12th 30 degree slice capable of fitting another tether the 'warning system' see's a 1 degree overlap that really doesn't exist. On a side note I think this is something else we can fix to make the system more even. 
 
@@ -36,7 +36,7 @@ Amount of damage each weapon does with a direct hit
   * Bomb = 3
   * Missile = 3
   * Crawler = 4
-  * Energy = 6
+  * Energy = 5
   * EMP = 2
   * Spike = 3
   * Mines = 3
@@ -58,7 +58,7 @@ The EMP has the largest radius of effect of any of the weapons. The damage radiu
 
 The image below has both the AA and the mines fired at absolute minimum power to help estimate the radius of their 'trigger zones'
 
-![](https://github.com/Scorched-Moon/site/wiki/images/radius_example1.png)
+![](https://github.com/Scorched-Moon/scorched-moon.github.io/wiki/images/radius_example1.png)
 
 As can be seen, the mines are just under the minimum range while anti-airs seem to reach about 25% farther then minimum.
 
