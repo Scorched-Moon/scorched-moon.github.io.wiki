@@ -5,8 +5,8 @@ This is the main wiki page for Scorched Moon, it is currently a work in progress
 ## Pages of Interest
 [FAQ's](https://github.com/Scorched-Moon/site/wiki/FAQs)
 
-[Scorched Moon Milestones](https://github.com/Scorched-Moon/site/wiki/milestones)
+[Scorched Moon Milestones](https://github.com/Scorched-Moon/scorched-moon.github.io/wiki/milestones)
 
-[Scorched Moon Server Manual](https://github.com/Scorched-Moon/site/wiki/Server_Manual)
+[Scorched Moon Server Manual](https://github.com/Scorched-Moon/scorched-moon.github.io/wiki/Server_Manual)
 
-[Scorched Moon Client Manual](https://github.com/Scorched-Moon/site/wiki/Client_Manual)
+[Scorched Moon Client Manual](https://github.com/Scorched-Moon/scorched-moon.github.io/wiki/Client_Manual)
