@@ -1,5 +1,5 @@
 # Unit size and distances #
-OMBC map editor uses a grid system for placing objects such as buildings, water, and energy. A small energy pool or building is the absolute smallest map tile size allowed on the grid. By creating a special map with small energy pools placed as close together as the map editor allows I was able to measure roughly how far shots travel without wind or height differences. 
+OMBC map editor uses a grid system for placing objects such as buildings, water, and energy. A small energy pool is the absolute smallest map tile size allowed on the grid. By creating a special map with small energy pools placed as close together as the map editor allows I was able to measure roughly how far shots travel without wind or height differences. 
 
 
 A tower launched from hub with maximum power.
