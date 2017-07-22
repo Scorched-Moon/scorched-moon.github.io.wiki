@@ -71,4 +71,4 @@ Version 0.5 to 1.0 will be beta testing and resolving any further bugs found. At
 
 ## Version 1.0 - pending ##
 
-At version 1.0 Scorched Moon will be complete. Any further work will be optional features not currently planned like a possible rank/ladder system. 
+At version 1.0 Scorched Moon will be complete. Any further work will be optional features not currently planned like a possible rank/ladder system or embedded web interface.
