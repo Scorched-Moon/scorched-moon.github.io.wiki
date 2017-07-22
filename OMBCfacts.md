@@ -3,7 +3,7 @@ OMBC map editor uses a grid system for placing objects such as buildings, water,
 
 ![](https://github.com/Scorched-Moon/scorched-moon.github.io/wiki/images/radius_example1.png)
 
-A single screen (not map) is an exact 16x16 MU grid. Note the tiles for the map are bigger then each unit is in the game though I believe internally the unit takes up the entire 2x2 MU square. Also each unit is bigger then the tethers. I estimate that a tether is about half the size of a hub in both height & width making them 1 MU each though this doesn't match exactly with the map tiles. The number of 'dots' in a tether are not related to the distance traveled and can not be used to measure distance. Placing a unit at minimum distance in a cardinal direction will consistently have 4 dots but at a diagonal direction will have 5. 
+A single screen (not map) is an exact 16x16 MU grid. Note the tiles for the map appear larger then the buildings are in the game. Despite this I believe internally the buildings take up the entire 2x2 MU square of the small energy pools. Also, each building is bigger then the dots that make up the tethers. I estimate that a tether dot is about half the size of a hub in both height & width making them 1 MU each though this doesn't match exactly with the map tiles. The number of dots in a tether are not related to the distance travelled and can not be used to measure distance. Placing a unit at minimum distance in a cardinal direction will consistently have 4 dots but at a diagonal direction will have 5. 
 
   * Hub maximum = just under 17 MU's (though definitely higher then 16 grids)
   * Hub minimum = exactly 4 MU's
