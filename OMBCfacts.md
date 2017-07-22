@@ -1,13 +1,17 @@
-# Hub and offense firing stats #
-OMBC map editor uses a grid system for placing objects such as buildings, water, and energy. Small energy pools only take up one grid square each. By creating a special map with small energy pools being used to mark distance I was able to measure roughly how far shots travel without wind or height differences. Be aware that a single screen (not a map) is an exact 8x8 grid. Also the grid system for the map and the grid system for placing units don't sync 100% with each other. The tiles for the map are bigger then each unit is in the game. Also each unit is bigger then the tethers. I estimate that a tether is about half the size of a hub in both height & width (i.e. 1/4 size). 
-  * Hub maximum = just under 8.5 grids (though definitely higher then 8 grids)
-  * Hub minimum = exactly 2 grids
-  * Offense maximum = exactly 15 grids
-  * Offense minimum = exactly 2 grids
-  * AA's = exactly 3 grids
-  * mine = exactly 1 grid
+# Unit size and distances #
+OMBC map editor uses a grid system for placing objects such as buildings, water, and energy. The smallest amount of distance the map editor allows on the grid I call Map Units or MU's for short. Small energy pools and all buildings are a square making up 2x2 MU's each. By creating a special map with small energy pools being used to mark distance I was able to measure roughly how far shots travel without wind or height differences. 
 
-Also note that the number of 'dots' in a tether are not related to the distance traveled and can not be used to measure distance.. Placing a unit at minimum distance in a cardinal direction will consistently have 4 dots but at a diagonal direction will have 5. 
+![](https://github.com/Scorched-Moon/scorched-moon.github.io/wiki/images/radius_example1.png)
+
+A single screen (not map) is an exact 16x16 MU grid. Note the tiles for the map are bigger then each unit is in the game though I believe internally the unit takes up the entire 2x2 MU square. Also each unit is bigger then the tethers. I estimate that a tether is about half the size of a hub in both height & width making them 1 MU each though this doesn't match exactly with the map tiles. The number of 'dots' in a tether are not related to the distance traveled and can not be used to measure distance. Placing a unit at minimum distance in a cardinal direction will consistently have 4 dots but at a diagonal direction will have 5. 
+
+  * Hub maximum = just under 17 MU's (though definitely higher then 16 grids)
+  * Hub minimum = exactly 4 MU's
+  * Offense maximum = exactly 30 MU's
+  * Offense minimum = exactly 4 MU's
+  * AA's Radius = about 5 MU's
+  * Mine Radius = about 3 MU's
+
 
 # Tether spacing stats #
 Tethers can not overlap each other. In OMBC if a player attempts to launch a tethered projectile to close to another tether a warning circle appears and the game will not allow the hub to fire. Using a blank map and firing tethers in a circle we have attempted to measure the minimum angle between tethers. As can be seen in the 2 images below:
@@ -54,16 +58,8 @@ Disabled units become active at the end of next turn of the player that disabled
 The EMP has the largest radius of effect of any of the weapons. The damage radius is relatively small, about the size of a regular bomb. The EMP affect reaches for half of a hubs throwing distance. Note this is larger then the EMP 'explosion' graphic appears. I tested this by launching a tower at maximum range. I then launched EMP's at various ranges to determine where on the power bar the EMP would still disable the tower and when it would not. Launching the EMP at exactly half power would cause the tower to be disabled but 1 section less and it would not. Of interesting note is that at both halfway and one under the launching hub was not disabled. This means that launching at half power is not exactly half way along the tether. This makes sense since there is a minimum launch radius. 
 
 
-# Mine & anti-air range #
-
-The image below has both the AA and the mines fired at absolute minimum power to help estimate the radius of their 'trigger zones'
-
-![](https://github.com/Scorched-Moon/scorched-moon.github.io/wiki/images/radius_example1.png)
-
-As can be seen, the mines are just under the minimum range while anti-airs seem to reach about 25% farther then minimum.
-
 # Power Bar #
 The power bar has 18 increments for power levels. It takes just under 3 seconds for it to make one complete pass (both up and down), sadly we are unable to be more accurate in our timing. Based off our best estimates though, this means it will take about 1.5 seconds for the bar to make one incomplete pass (one way). Divide this by 18 and you get 0.083+ seconds for each increment. OMBC most likely works by running the power bar at about .08 seconds per increment. This comes to 2.88 seconds for one complete pass which would explain why it is just under 3 seconds instead of being 3 seconds exactly.
 
 # Networking #
-OMBC uses port 47624 for IP games. It uses a port somewhere between 2100 & 2800 for LAN games. Because we don't care about backwards compatibility with OMBC we are using port 6112 instead. This port is used by many other RTS games (most notably starcraft) and will make it easier for users to configure firewall settings when playing MoonPy over a network or the internet.
+OMBC uses port 47624 for IP games. It uses a port somewhere between 2100 & 2800 for LAN games. Because we don't care about backwards compatibility with OMBC we are using port 6112 instead. This port is used by many other RTS games (most notably starcraft) and will make it easier for users to configure firewall settings when playing Scorched Moon over a network or the internet.
