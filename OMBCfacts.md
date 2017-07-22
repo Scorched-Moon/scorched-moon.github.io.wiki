@@ -1,16 +1,20 @@
 # Unit size and distances #
-OMBC map editor uses a grid system for placing objects such as buildings, water, and energy. The smallest amount of distance the map editor allows on the grid I call Map Units or MU's for short. Small energy pools and all buildings are a square making up 2x2 MU's each. By creating a special map with small energy pools being used to mark distance I was able to measure roughly how far shots travel without wind or height differences. 
+OMBC map editor uses a grid system for placing objects such as buildings, water, and energy. A small energy pool or building is the absolute smallest map tile size allowed on the grid. By creating a special map with small energy pools placed as close together as the map editor allows I was able to measure roughly how far shots travel without wind or height differences. 
+
+![](https://github.com/Scorched-Moon/scorched-moon.github.io/wiki/images/range_example1.png)
+A tower launched from hub with maximum power.
 
 ![](https://github.com/Scorched-Moon/scorched-moon.github.io/wiki/images/radius_example1.png)
+The radius of an anti-air and mines launched with minimum power.
 
-A single screen (not map) is an exact 16x16 MU grid. Note the tiles for the map are bigger then each unit is in the game though I believe internally the unit takes up the entire 2x2 MU square. Also each unit is bigger then the tethers. I estimate that a tether is about half the size of a hub in both height & width making them 1 MU each though this doesn't match exactly with the map tiles. The number of 'dots' in a tether are not related to the distance traveled and can not be used to measure distance. Placing a unit at minimum distance in a cardinal direction will consistently have 4 dots but at a diagonal direction will have 5. 
+A single screen (not map) is an exact 8x8 tile grid. Note that shots don't necesarrily line up with the grid as units can land "off grid". I estimate that a tether is about half the size of a hub in both height & width though this doesn't match exactly with the map tiles. The number of 'dots' in a tether are not related to the distance traveled and can not be used to measure distance. Placing a unit at minimum distance in a cardinal direction will consistently have 4 dots but at a diagonal direction will have 5. 
 
-  * Hub maximum = just under 17 MU's (though definitely higher then 16 grids)
-  * Hub minimum = exactly 4 MU's
-  * Offense maximum = exactly 30 MU's
-  * Offense minimum = exactly 4 MU's
-  * AA's Radius = about 5 MU's
-  * Mine Radius = about 3 MU's
+  * Hub maximum = about 8.5 tiles's
+  * Hub minimum = exactly 2 tiles's
+  * Offense maximum = exactly 15 tiles's
+  * Offense minimum = exactly 2 tile's
+  * AA's Radius = about 2.5 tile's
+  * Mine Radius = about 1 tile
 
 
 # Tether spacing stats #
