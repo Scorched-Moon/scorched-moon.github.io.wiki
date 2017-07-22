@@ -2,10 +2,13 @@
 OMBC map editor uses a grid system for placing objects such as buildings, water, and energy. A small energy pool or building is the absolute smallest map tile size allowed on the grid. By creating a special map with small energy pools placed as close together as the map editor allows I was able to measure roughly how far shots travel without wind or height differences. 
 
 ![](https://github.com/Scorched-Moon/scorched-moon.github.io/wiki/images/range_example1.png)
+
 A tower launched from hub with maximum power.
 
 ![](https://github.com/Scorched-Moon/scorched-moon.github.io/wiki/images/radius_example1.png)
+
 The radius of an anti-air and mines launched with minimum power.
+
 
 A single screen (not map) is an exact 16x16 MU grid. Note the tiles for the map appear larger then the buildings are in the game. Despite this I believe internally the buildings take up the entire 2x2 MU square of the small energy pools. Also, each building is bigger then the dots that make up the tethers. I estimate that a tether dot is about half the size of a hub in both height & width making them 1 MU each though this doesn't match exactly with the map tiles. The number of dots in a tether are not related to the distance travelled and can not be used to measure distance. Placing a unit at minimum distance in a cardinal direction will consistently have 4 dots but at a diagonal direction will have 5. 
 
