@@ -52,7 +52,7 @@ We take suggestions but remember we're all unpaid volunteers doing this out love
 MoonPy was our initial attempt at remaking Moonbase Commander. MoonPy did reach a playable state however there were some fundamental design flaws to it that resulted in bugs we could not fix with the engine we were using. Because of this we started over with Scorched Moon which is being built with our own engine.
 
 ### Can I still get MoonPy?
-You can sometimes find MoonPy floating around on various 3rd party websites and our project maintainer keeps a copy of the source on his personal GitHub account but we do not support MoonPy anymore.
+You can sometimes find MoonPy floating around on various 3rd party websites and our project maintainer keeps a copy of the source on his [GitHub account](https://github.com/Donkyhotay/MoonPy) but we do not support MoonPy anymore.
 
 ### I found a bug, what do I do?
 Great, identifying them is (usually) the hardest part. However Scorched Moon is still early in development and we're not directly tracking bugs until we at least reach alpha.
