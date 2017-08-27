@@ -67,7 +67,7 @@ The EMP has the largest radius of effect of any of the weapons. The damage radiu
 
 ## Power Bar 
 
-The power bar has 18 increments for power levels. It takes just under 3 seconds for it to make one complete pass (both up and down), sadly we are unable to be more accurate in our timing. Based off our best estimates though, this means it will take about 1.5 seconds for the bar to make one incomplete pass (one way). Divide this by 18 and you get 0.083+ seconds for each increment. OMBC most likely works by running the power bar at about .08 seconds per increment. This comes to 2.88 seconds for one complete pass which would explain why it is just under 3 seconds instead of being 3 seconds exactly.
+The power bar has 18 increments for power levels. It takes just under 3 seconds for it to make one complete pass (both up and down), sadly we are unable to be more accurate in our timing. Based off our best estimates though, this means it will take about 1.5 seconds for the bar to make one incomplete pass (one way). Dividing 3 seconds by 36 increments and you get 0.083+ seconds for each increment. OMBC most likely works by running the power bar at about .08 seconds per increment. This comes to 2.88 seconds for one complete pass which would explain why it is just under 3 seconds instead of being 3 seconds exactly.
 
 ## Networking 
 
